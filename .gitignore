@@ -1,0 +1,8 @@
+.env
+*.key
+cosign.key
+__pycache__/
+.venv/
+*.tar
+weights/
+.DS_Store
